@@ -1087,7 +1087,7 @@ call-to-action .button {
   background: #191919;
   padding-top: 96px;
   padding-bottom: 102px;
-  color: #636363;
+  color: #c8c8c8;
 }
 #contact .section-head {
   margin-bottom: 42px;
@@ -1239,7 +1239,7 @@ call-to-action .button {
 footer {
   padding-top: 48px;
   margin-bottom: 48px;
-  color: #303030;
+  color: #888;
   font-size: 14px;
   text-align: center;
   position: relative;
@@ -1324,4 +1324,64 @@ footer .social-links li:first-child {
 }
 #go-top a:hover {
   background-color: #0f9095;
+}
+
+/* ------------------------------------------------------------------ */
+/* j. Modernized Resume Bullets, Skill Tags & Hero Readability
+/* ------------------------------------------------------------------ */
+
+header .banner-text {
+  background: rgba(15, 15, 15, 0.45);
+  padding: 28px 24px 16px 24px;
+  border-radius: 12px;
+}
+
+#resume .work-bullets {
+  list-style: disc outside;
+  margin-left: 20px;
+  margin-bottom: 24px;
+}
+
+#resume .work-bullets li {
+  line-height: 26px;
+  margin-bottom: 8px;
+  color: #4a4a4a;
+}
+
+.skill-categories {
+  margin-top: 6px;
+}
+
+.skill-group {
+  margin-bottom: 26px;
+}
+
+.skill-category-title {
+  font: 16px/24px "opensans-bold", sans-serif;
+  color: #313131;
+  margin-bottom: 12px;
+}
+
+.skill-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.skill-tag {
+  display: inline-block;
+  background: #f0f4f5;
+  color: #222;
+  border: 1px solid #d4e3e5;
+  border-left: 3px solid #11abb0;
+  border-radius: 4px;
+  padding: 6px 14px;
+  font: 14px/20px "opensans-semibold", sans-serif;
+  transition: all 0.2s ease-in-out;
+}
+
+.skill-tag:hover {
+  background: #11abb0;
+  color: #fff;
+  border-color: #11abb0;
 }
